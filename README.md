@@ -41,7 +41,8 @@ let apiKey = "YOUR_API_KEY_HERE";
 ```
 
 ## 🌐 Live Demo
-Check out the live version hosted on Netlify:
-👉 loresweatherapp.netlify.app
+Check out the live version hosted on Netlify:  
+👉 [loresweatherapp.netlify.app](https://loresweatherapp.netlify.app)
+
 
 Coded by Lore
